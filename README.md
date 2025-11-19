@@ -2,6 +2,22 @@
  -Create React App
  -Configure tailwindcss
  -Header
+ -Routing of app 
+ -login
+ -sign up form 
+ -form Validation 
+ -useRef hook 
+ -Firebase Setup
+ -Deploying our project to deploy 
+ -create signup user account
+ -Implement Sign In User Api
+ -Created redux store ith userSlice
+ -Implemented Sign Out
+ -Update Profile
+ - Fetch from TMDB Movies
+ 
+
+
 
 
 
