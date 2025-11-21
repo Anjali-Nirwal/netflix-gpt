@@ -3,9 +3,10 @@ import Header from "./Header.js";
 import{ useState , useRef} from "react";
 import { auth } from "../utils/firebase.js";
 import { createUserWithEmailAndPassword , signInWithEmailAndPassword , updateProfile} from "firebase/auth";
-import { useNavigate} from "react-router-dom";
+
 import { useDispatch } from "react-redux";
 import { addUser } from "../utils/userSlice.js";
+import { FP_BG, USER_AVATAR } from "../utils/constants.js";
 
 const Login = () => {
   const [isSignInForm , setIsSignInForm] = useState(true);
@@ -14,7 +15,7 @@ const Login = () => {
   const name = useRef(null);
   const email = useRef(null);
   const password = useRef(null);
-  const navigate = useNavigate();
+ 
   const dispatch = useDispatch();
 
 
@@ -39,7 +40,8 @@ const Login = () => {
     // Signed up 
     const user = userCredential.user;
     updateProfile(auth.currentUser, {
-  displayName:name.current.value , photoURL: "https://example.com/jane-q-user/profile.jpg"
+  displayName:name.current.value ,
+   photoURL: USER_AVATAR,
 }).then(() => {
    const {uid , email , displayName , photoURL} = auth.currentUser;
    dispatch(
@@ -50,26 +52,24 @@ const Login = () => {
       photoURL:photoURL
     })
   );
-    navigate("/browse")
+    
 }).catch((error) => {
  setErrorMessage(error.message);
 });
-    console.log(user);
-    navigate("/browse");
-   
-   })
+  })
    .catch((error) => {
     const errorCode = error.code;
     const errorMessage = error.message;
     setErrorMessage(errorCode+"-"+errorMessage)
-    // ..
+    
    });
-    }else{signInWithEmailAndPassword(auth, email.current.value, password.current.value)
+    }else{
+      signInWithEmailAndPassword(auth, email.current.value, password.current.value)
   .then((userCredential) => {
     // Signed in 
     const user = userCredential.user;
    console.log(user);
-   navigate("/browse");
+  
 
   })
   .catch((error) => {
@@ -86,11 +86,10 @@ const Login = () => {
     <div className="relative h-screen w-screen">
       <Header />
       <img
-        src="https://assets.nflxext.com/ffe/siteui/vlv3/e94073b0-a056-402f-9015-16cb1e7e45c2/web/IN-en-20251110-TRIFECTA-perspective_46e74acc-70aa-4691-988a-dbcf958149d1_large.jpg"
+        src={FP_BG}
         alt="logo"
         className="absolute top-0 left-0 w-full h-full object-cover -z-10" />
-
-        <form onSubmit={(e)=> e.preventDefault()}
+      <form onSubmit={(e)=> e.preventDefault()}
         className="w-full md:w-3/12 absolute p-12 bg-black my-36 mx-auto right-0 left-0 text-white rounded-lg bg-opacity-80">
         <h1 className="font-bold text-3xl text-white mb-2 m-4">{isSignInForm ? " Sign In" : " Sign Up"}</h1>
          {!isSignInForm && (<input

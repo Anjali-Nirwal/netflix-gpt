@@ -15,7 +15,10 @@
  -Implemented Sign Out
  -Update Profile
  - Fetch from TMDB Movies
- 
+ -Bugfix : Sign up user displayname and profile picture update
+ -BugFix: if the user is not logged in Redirect /browse to Login Page and vice-versa 
+ -Unsubscribe to the onAuthstateChnage Callback
+ -Add hardcoded values to the constants files 
 
 
 
