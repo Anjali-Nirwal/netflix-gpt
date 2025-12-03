@@ -8,17 +8,17 @@ import { getAuth } from "firebase/auth";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyDdHtedcEKgXN_5cjCy7eCyouxhewQHFT4",
-  authDomain: "netflixgpt-4602c.firebaseapp.com",
-  projectId: "netflixgpt-4602c",
-  storageBucket: "netflixgpt-4602c.firebasestorage.app",
-  messagingSenderId: "1056894144828",
-  appId: "1:1056894144828:web:e9fbfcb2b3f92409cb8e39",
-  measurementId: "G-YZ2W25XP0K"
+  apiKey: "AIzaSyA7yNjlZFaCTmNmGdNRJpIaWePatlJfDsI",
+  authDomain: "netflix-gpt-791af.firebaseapp.com",
+  projectId: "netflix-gpt-791af",
+  storageBucket: "netflix-gpt-791af.firebasestorage.app",
+  messagingSenderId: "830283119846",
+  appId: "1:830283119846:web:a9f08d7ae4fbacf27e0f27",
+  measurementId: "G-RELMLHNG85"
 };
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);  
+const analytics = getAnalytics(app);
 
  export const auth = getAuth();

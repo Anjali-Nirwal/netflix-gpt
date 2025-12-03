@@ -18,7 +18,20 @@
  -Bugfix : Sign up user displayname and profile picture update
  -BugFix: if the user is not logged in Redirect /browse to Login Page and vice-versa 
  -Unsubscribe to the onAuthstateChnage Callback
- -Add hardcoded values to the constants files 
+ -Add hardcoded values to the constants files
+ -Register TMDB API & create an app & get access token
+ -Get Data from the TMDB no playing movie list API
+ -Custom hooks for now 
+ playing Movies
+ -Create movieSlice
+ -Update store with movies Date
+ -Planning for MainContainer & Secondary container
+ -Fetch Data for Trailer Video 
+ -update store with trailer video Date
+ -Embedded the youtube video and make it autoplay and mute 
+ -Tailwind classes to make Main Container look awesome 
+
+
 
 
 

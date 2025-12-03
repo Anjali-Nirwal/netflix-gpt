@@ -24,8 +24,8 @@ const Login = () => {
     //validate the dorem data 
     //checkvalidateDAta
      
-    console.log(email.current.value);
-    console.log(password.current.value);
+    // console.log(email.current.value);
+    // console.log(password.current.value);
 
     const message = checkValidData(email.current.value , password.current.value);
     setErrorMessage(message);
@@ -68,7 +68,7 @@ const Login = () => {
   .then((userCredential) => {
     // Signed in 
     const user = userCredential.user;
-   console.log(user);
+   
   
 
   })
