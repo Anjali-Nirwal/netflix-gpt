@@ -30,7 +30,12 @@
  -update store with trailer video Date
  -Embedded the youtube video and make it autoplay and mute 
  -Tailwind classes to make Main Container look awesome 
-
+ -Build Secondary component
+ -Build MoviesList 
+ -build Movie Card
+ -TMDB Image CDN URL
+ -Made the Browse page amazing with Tailwind CSS
+ -usePopularMovies Custom hook 
 
 
 
